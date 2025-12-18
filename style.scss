@@ -1,0 +1,58 @@
+// Variables
+$primary-color: #0077cc;
+$dark-color: #333;
+$light-bg: #f4f4f4;
+$font-main: Arial, Helvetica, sans-serif;
+
+// Base styles
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-main;
+  background-color: $light-bg;
+  color: $dark-color;
+  line-height: 1.6;
+}
+
+// Layout
+header, footer {
+  background-color: $dark-color;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 6px;
+}
+
+// Links
+a {
+  color: $primary-color;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+// Buttons
+button {
+  background: $primary-color;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+
+  &:hover {
+    background: darken($primary-color, 10%);
+  }
+}
